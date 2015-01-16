@@ -12,11 +12,10 @@ var keyMirror = require('react/lib/keyMirror');
 
 var ActionTypes = keyMirror({
 
-  // Route action types
-  SET_CURRENT_ROUTE: null,
-
-  // Page action types
-  SET_CURRENT_PAGE: null
+  LOAD_PAGE: null,
+  LOAD_PAGE_SUCCESS: null,
+  LOAD_PAGE_ERROR: null,
+  CHANGE_LOCATION: null
 
 });
 
