@@ -11,10 +11,7 @@ import React, { PropTypes } from 'react';
 import withStyles from 'isomorphic-style-loader/lib/withStyles';
 import s from './Register.css';
 
-const title = 'New User Registration';
-
-function Register(props, context) {
-  context.setTitle(title);
+function Register({ title }) {
   return (
     <div className={s.root}>
       <div className={s.container}>
@@ -25,6 +22,6 @@ function Register(props, context) {
   );
 }
 
-Register.contextTypes = { setTitle: PropTypes.func.isRequired };
+Register.propTypes = { title: PropTypes.string.isRequired };
 
 export default withStyles(s)(Register);
